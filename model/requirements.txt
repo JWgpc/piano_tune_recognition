@@ -1,0 +1,8 @@
+torch
+numpy
+librosa
+scipy
+numba
+soundfile
+audioread
+tqdm
